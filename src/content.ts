@@ -2,6 +2,7 @@ export type Lang = 'ar' | 'en';
 
 export const brand = 'Sendoo';
 export const waHref = 'https://wa.me/201060040222';
+export const demoHref = 'https://sendoo.online/web/login?db=odoo';
 export const phoneDisplay = '01060040222';
 export const phoneIntl = '+20 106 004 0222';
 

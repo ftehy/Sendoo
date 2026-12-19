@@ -290,6 +290,12 @@ body {
 .sd-lang span {
     font-weight: 600;
 }
+.sd-tools .sd-nav-demo {
+    height: 38px;
+    padding: 0 12px;
+    font-size: 13.5px;
+    white-space: nowrap;
+}
 
 .sd-btn {
     display: inline-flex;
@@ -1140,6 +1146,13 @@ body {
     }
     .sd-nav-cta {
         display: none;
+    }
+    .sd-tools {
+        gap: 4px;
+    }
+    .sd-tools .sd-icon-btn,
+    .sd-tools .sd-nav-demo {
+        padding-inline: 8px;
     }
     .sd-mark svg {
         height: 22px;

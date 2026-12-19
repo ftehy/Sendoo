@@ -1,5 +1,5 @@
 import type { Copy, Lang } from '../content';
-import { brand, waHref } from '../content';
+import { brand, demoHref, waHref } from '../content';
 import { Icon } from './Icons';
 import { Wordmark } from './Wordmark';
 
@@ -25,6 +25,9 @@ export function Nav({ t, lang, theme, onSwitchLang, onSwitchTheme }: NavProps) {
                 <a href="#faq">{t.nav.faq}</a>
             </nav>
             <div className="sd-tools">
+                <a className="sd-btn sd-btn-ghost sd-nav-demo" href={demoHref} target="_blank" rel="noopener noreferrer">
+                    {lang === 'ar' ? 'ديمو' : 'Demo'}
+                </a>
                 <button type="button" className="sd-icon-btn sd-lang" onClick={onSwitchLang} aria-label={t.footer.lang}>
                     <Icon name="globe" size={16} />
                     <span>{t.langLabel}</span>

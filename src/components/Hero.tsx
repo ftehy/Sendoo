@@ -1,5 +1,5 @@
 import type { Copy, Lang } from '../content';
-import { waHref } from '../content';
+import { demoHref, waHref } from '../content';
 import { Icon } from './Icons';
 import { HeroVisual } from './HeroVisual';
 
@@ -21,6 +21,9 @@ export function Hero({ t, lang }: { t: Copy; lang: Lang }) {
                     <a className="sd-btn sd-btn-primary" href={waHref} target="_blank" rel="noopener noreferrer">
                         <Icon name="wa" size={19} />
                         {t.hero.primary}
+                    </a>
+                    <a className="sd-btn sd-btn-ghost" href={demoHref} target="_blank" rel="noopener noreferrer">
+                        {lang === 'ar' ? 'جرّب الديمو' : 'Try the demo'}
                     </a>
                     <a className="sd-btn sd-btn-quiet" href="#sectors">
                         {t.hero.secondary}
